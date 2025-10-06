@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    /*font-family:;*/
+}
+
+main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+header{
+    background-size: 500px 400px;
+    background-image: url(../images/cursos.png);
+    padding: 100px;
+}
+
+header img{
+    max-width: 80px;
+}
+
+header nav ul{
+    display: flex;
+    justify-content: end;
+}
+
+header nav ul li{
+    list-style: none;
+    justify-content: end;
+}
+
+header nav ul li a{
+    font-size: 22px;
+    color: rgb(252, 251, 252);
+    text-decoration: none;
+    padding: 25px 35px;
+}
+
+article{
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: row;
+    align-self: center;
+    flex-wrap: wrap;
+}
+
+article #quienesSomosBox{
+    width: 100%;
+    max-width: 800px;
+    margin-top: 20px;
+}
+
+article #quienesSomosBox p{
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+article #quienesSomosBox h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+article #beneficiosBox ul{
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+article #beneficiosBox{
+    width: 100%;
+    max-width: 800px;
+}
+
+article #beneficiosBox h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+article #beneficiosBox li{
+    margin-bottom: 20px;
+    list-style:circle;
+}
+
+article #imgBox{
+    width: 500px;
+    height: 300px;
+}
+article #imgBox img{
+    width: 100%;
+    height: 100%;
+}
+
+footer{
+    background-color: rgb(230, 3, 3);
+    text-align: center;
+    color:white;
+    padding: 10px;
+}
+
+#rrss{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+#rrss li{
+    list-style: none;
+    margin-bottom: 100px;
+}
+
+#rrss img{
+    margin-right: 20px;
+    filter: invert(1);
+    width: 30px;
+}
+
+#cursosInglesBox ul{
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+#cursosInglesBox{
+    padding: 50px;
+    background-color: blue;
+    color: white;
+    border-radius: 15px;
+}
+
+#cursosInglesBox h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+#cursosInglesBox li{
+    margin-bottom: 20px;
+    list-style:circle;
+}
+
+#cursosFrancesBox{
+    padding: 50px;
+    background-color: red;
+    color: white;
+    border-radius: 15px;
+}
+
+#cursosFrancesBox h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+#cursosFrancesBox li{
+    margin-bottom: 20px;
+    list-style:circle;
+}
+
+#cursosAlemanBox{
+    padding: 50px;
+    background-color: rgb(216, 216, 23);
+    color: white;
+    border-radius: 15px;
+}
+
+#cursosAlemanBox h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+#cursosAlemanBox li{
+    margin-bottom: 20px;
+    list-style:circle;
+}
+
+#imgCursosBox{
+    margin-top: 20px;
+    width: 300px;
+    height: 300px;
+}
+
+#imgCursosBox img{
+    width: 100%;
+    height: 100%;
+}
+
+#sucursalesBox{
+    width: 100%;
+    max-width: 800px;
+    margin-top: 20px;
+}
+
+#sucursalesBox h2{
+    text-align: justify;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#mapaBox{
+    width: 100%;
+    height: cover;
+}
+
+#formulariosBox h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+#comentariosBox h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+
+header nav ul li a:hover{
+    background-color: rgb(252, 251, 252);
+    color: rgb(230, 3, 3);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+#rrss img:hover{
+    transform: translateY(-15px);
+    transition: 0.5s;
+}
